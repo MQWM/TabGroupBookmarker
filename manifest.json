@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "标签组书签工具",
+  "version": "1.0",
+  "description": "一键将标签组内所有标签页保存为书签文件夹",
+  "permissions": [
+    "tabs",
+    "bookmarks",
+    "storage",
+    "tabGroups"
+  ],
+  "action": {
+    "default_icon": {
+      "16": "images/icon16.png",
+      "48": "images/icon48.png",
+      "128": "images/icon128.png"
+    },
+    "default_popup": "popup.html"
+  },
+  "icons": {
+    "16": "images/icon16.png",
+    "48": "images/icon48.png",
+    "128": "images/icon128.png"
+  }
+}
